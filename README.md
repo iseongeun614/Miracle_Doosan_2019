@@ -17,7 +17,7 @@ Target: 정규시즌 우승(1), 우승 실패(0)
 
 | 파일명 | 설명 |
 |---|---|
-| miracle-doosan.ipynb | 프로젝트 전체 코드 |
+| Miracle_Doosan.ipynb | 프로젝트 전체 코드 |
 | train.csv | 학습 데이터 |
 | test_x.csv | 예측 데이터 |
 | test_y.csv | 실제 정답 데이터 |
