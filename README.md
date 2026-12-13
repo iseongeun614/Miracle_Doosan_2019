@@ -24,7 +24,7 @@ sample_submission.csv - 예측 결과 저장 양식
 
 1) 본 GitHub 저장소의 Code → Download ZIP을 클릭하여 전체 파일을 다운로드한 후 압축을 해제한다.
 2) Google Colab(https://colab.research.google.com/) 에 접속한다.
-3) 파일 → 노트 업로드를 선택하여 miracle-doosan.ipynb 파일을 불러온다.
+3) 파일 → 노트 업로드를 선택하여 Miracle_Doosan.ipynb 파일을 불러온다.
 4) 런타임에 연결한다.
 5) 왼쪽 파일 탭에서 최상위 폴더(/)에 다음 CSV 파일 4개를 업로드한다.
     train.csv, test_x.csv, test_y.csv, sample_submission.csv
