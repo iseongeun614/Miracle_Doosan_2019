@@ -14,11 +14,15 @@ Target: 정규시즌 우승(1), 우승 실패(0)
 원본 데이터 출처: https://github.com/comographer/kbo-crawler
 
 ## 3. 파일 구성
-Miracle_Doosan.ipynb - 프로젝트 전체 코드
-train.csv - 학습 데이터
-test_x.csv - 예측 데이터
-test_y.csv - 실제 정답 데이터
-sample_submission.csv - 예측 결과 저장 양식
+
+| 파일명 | 설명 |
+|---|---|
+| miracle-doosan.ipynb | 프로젝트 전체 코드 |
+| train.csv | 학습 데이터 |
+| test_x.csv | 예측 데이터 |
+| test_y.csv | 실제 정답 데이터 |
+| sample_submission.csv | 예측 결과 저장 양식 |
+
 
 ## 4. 실행 방법 (Google Colab 기준)
 
