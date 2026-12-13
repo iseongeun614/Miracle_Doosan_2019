@@ -31,9 +31,9 @@ GitHub에 공개된 KBO 경기 기록을 가공하여 자체 데이터셋을 구
 2) Google Colab(https://colab.research.google.com/) 에 접속한다.
 3) 파일 → 노트 업로드를 선택하여 Miracle_Doosan.ipynb 파일을 불러온다.
 4) 런타임에 연결한다.
-5) 왼쪽 파일 탭에서 최상위 폴더(/)에 다음 CSV 파일 4개를 업로드한다.
+5) 왼쪽 파일 탭에서 `/content/` 폴더에 다음 CSV 파일 4개를 업로드한다.
     train.csv, test_x.csv, test_y.csv, sample_submission.csv
-6) CSV 파일 경로가 각각 /train.csv, /test_x.csv, /test_y.csv, /sample_submission.csv인지 확인한다.
+6) 각 CSV 파일이 `/content/` 폴더 내부에 위치하는지 확인한다.
 7) 첫 번째 코드 셀에서 CatBoost 라이브러리를 설치한다. 설치 코드는 Notebook에 포함되어 있다.
 8) 상단 메뉴에서 런타임 → 모두 실행을 선택한다.
 9) 모델의 학습 결과와 2019년 두산의 날짜별 우승 확률 추정치를 확인한다.
